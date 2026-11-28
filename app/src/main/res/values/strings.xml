@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">TrendMaxx Remote</string>
+
+    <string name="remote_power">Power</string>
+    <string name="remote_tv_radio">TV/Rádio</string>
+    <string name="remote_vf">VF</string>
+    <string name="remote_mute">Mute</string>
+    <string name="remote_sub_t">SUB.T</string>
+    <string name="remote_txt">TXT</string>
+    <string name="remote_sat">SAT</string>
+    <string name="remote_audio">AUDIO</string>
+    <string name="remote_menu">Menu</string>
+    <string name="remote_exit">Exit</string>
+    <string name="remote_fav">Fav</string>
+    <string name="remote_epg">EPG</string>
+    <string name="remote_ok">OK</string>
+    <string name="remote_up">Cima</string>
+    <string name="remote_down">Baixo</string>
+    <string name="remote_left">Esquerda</string>
+    <string name="remote_right">Direita</string>
+    <string name="remote_usb">USB</string>
+    <string name="remote_smart">Smart.A</string>
+    <string name="remote_apps">APPS</string>
+    <string name="remote_find">Find</string>
+    <string name="remote_zoom">Zoom</string>
+    <string name="remote_sleep">Sleep</string>
+    <string name="remote_timer">Timer</string>
+
+    <string name="remote_last">LAST</string>
+    <string name="remote_info">INFO</string>
+    <string name="remote_ch">CH</string>
+    <string name="remote_pg">PG</string>
+    <string name="remote_vol">VOL</string>
+    <string name="remote_vol_plus">VOL+</string>
+    <string name="remote_vol_minus">VOL−</string>
+
+    <string name="remote_slow">SLOW</string>
+    <string name="remote_play">PLAY</string>
+    <string name="remote_stop">STOP</string>
+    <string name="remote_fr">FR</string>
+    <string name="remote_ff">FF</string>
+    <string name="remote_sr">SR</string>
+    <string name="remote_sf">SF</string>
+    <string name="remote_rec">REC</string>
+
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_description">Automático segue o tema do sistema. Sua escolha fica salva no aparelho.</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Escuro</string>
+    <string name="settings_theme_system">Automático</string>
+
+    <string name="settings_remote_appearance">Aparência do controle</string>
+    <string name="settings_colored_keys">Botões coloridos</string>
+    <string name="settings_colored_keys_description">Quando desativado, as teclas coloridas do controle aparecem em cinza.</string>
+
+    <string name="settings_color_keys">Teclas coloridas</string>
+    <string name="settings_color_keys_description">Atalhos semânticos enviados diretamente ao receptor. Na página Controle, a faixa colorida envia as teclas coloridas originais.</string>
+    <string name="remote_subtitle">Subtítulo</string>
+    <string name="remote_text">Texto</string>
+</resources>

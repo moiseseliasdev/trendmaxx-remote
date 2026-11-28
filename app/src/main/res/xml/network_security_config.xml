@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- The legacy DuoSat/Trend receiver protocol uses plain HTTP over TCP on local network.
+         Cleartext is limited by app purpose; connections are made only to user-selected LAN devices. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
